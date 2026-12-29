@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Kashmala Naveed 👋
 
-<!--
-**KashmalaNaveedData/KashmalaNaveedData** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst
 
-Here are some ideas to get you started:
+I'm currently learning Data Analytics and building my skills in transforming raw data into meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills & Learning
+- SQL
+- Python
+- Pandas
+- Exploratory Data Analysis (EDA)
+- Microsoft Excel
+
+### Current Focus
+- Learning data cleaning and analysis
+- Practicing SQL queries
+- Working on my first Data Analytics portfolio project
+- Developing business-focused analytical skills
+
+### Projects
+🚧 Retail & E-commerce Sales Analysis — In Progress
+
+### Goal
+To grow as a Data Analyst by solving real-world business problems through data.
+
